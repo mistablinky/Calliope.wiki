@@ -4,15 +4,18 @@ Der Calliope mini ist ein Entwicklungsboard für den einfachen Einstieg in die d
 
 Dieses Respository enthält Codebeispiele für die Microsoft MakeCode Entwicklungsumgebung unter https://makecode.calliope.cc/. Die Beispiele führen Schritt für Schritt vom automatisch erzeugten Beispielcode beim Erstellen eines neuen Projektes bis zu einer Ambulance-Simulation mit Blaulicht und Sirene. Dabei wird der Zugriff auf Sensoren (Buttons) und Aktoren (LED-Matrix, RGB-LED, Speaker) eingeführt sowie die Verwendung von Schleifen, Logikbausteinen, Zeitgliedern und Variablen. Nach dem Öffnen der .hex-Dateien können die Beispiele sowohl in der Blockansicht, als auch in der JavaScript Ansicht editiert werden.
 
+### Codebeispiele auf Github und in MakeCode
 Um die Codebeispiele in der MakeCode Entwicklungsumgebung zu bearbeiten, sind die folgenden Schritte erforderlich:
 1. Zum Download sämtlicher Codebeispiele auf der Startseite des Repositories (https://github.com/mistablinky/Calliope-Ambulance) auf den grünen "Clone or download" Button klicken und anschließend "Download ZIP" auswählen. Im Downloadordner des verwendeten Browsers (z.B. C:\Users\myName\Downloads) wir ein ZIP-Archiv abgelegt, welches dann an eine beliebeige Stelle entpackt werden muss. ![HowTo-Screenshot: Download repository from Github](https://github.com/mistablinky/Calliope-Ambulance/blob/master/HowTo/download-from-github.png)
 2. Zum Öffnen einer .hex-Datei in der MakeCode Entwicklungsumgebung auf "Projekte" am oberen Bildschirmrand und anschließend auf "Datei importieren..." klicken. Danach über "Choose File" die .hex-Datei zum Öffnen auswählen. Dann auf "Los geht's" klicken. Das Codebeispiel wird nun in der Blockansicht angezeigt und kann editiert werden. ![HowTo-Screenshot: Open .hex-file in MakeCode editor](https://github.com/mistablinky/Calliope-Ambulance/blob/master/HowTo/open-in-makecode.png)
 3. Zum Speichern der Änderungen im MakeCode Editor am unteren Bildschirmrand auf das Diskettensymbol rechts neben dem Projektnamen klicken. Ggf. vor dem Speichern den Projektnamen anpassen. Im Downloadordner des verwendeten Browsers erscheint eine neue .hex-Datei mit der jeweiligen Projektbezeichnung. Bei mehrmaligem Speichern werden die Dateien im Dateinamen in Klammern durchnummeriert, z.B. "mini-myProject (13).hex". ![HowTo-Screenshot: Download .hex-file from MakeCode editor](https://github.com/mistablinky/Calliope-Ambulance/blob/master/HowTo/download-from-makecode.png)
 
+### Codebeispiele auf Calliope übertragen
 Um die Codebeispiele auf den Calliope mini zu übertragen und dort zu starten, sind unter Microsoft Windows die folgenden Schritte erforderlich:
 1. Calliope mini per micro-USB Kabel mit dem Comouter verbinden. Im Windows Explorer wird ein zusätzliches Laufwerk mit der Bezeichnung "MINI" angezeigt.
 2. .hex-Datei auswählen, mit der Maus auf das MINI-Laufwerkssymbol ziehen und dort loslassen. Die Übertragung auf den Calliope mini startet automatisch und ist am schnellen Blinken der gelben LED auf dem Calliope mini Board zu erkennen. Nach erfolgreicher Übertragung hört die gelbe LED auf zu blinken und leuchtet dauerhaft. Das Programm startet automatisch. ![HowTo-Screenshot: Upload .hex-file to Calliope mini](https://github.com/mistablinky/Calliope-Ambulance/blob/master/HowTo/transfer-to-calliope.png)
 
+### Repository Inhalt
 Die folgenden Codebeispiele sind im Repository enthalten. Die gleichnamigen .png-Grafikdateien zeigen das jeweilige Programm in der Blockansicht:
 1. mini-01_Ambulance-1.hex - Neues Projekt: blinkender Smily
 2. mini-01_Ambulance-2.hex - Blinkende RGB-LED (Rot/Grün)
