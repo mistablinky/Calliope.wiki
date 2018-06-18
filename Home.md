@@ -11,7 +11,7 @@ Um die Codebeispiele in der MakeCode Entwicklungsumgebung zu bearbeiten, sind di
 
 Um die Codebeispiele auf den Calliope mini zu übertragen und dort zu starten, sind unter Microsoft Windows die folgenden Schritte erforderlich:
 1. Calliope mini per micro-USB Kabel mit dem Comouter verbinden. Im Windows Explorer wird ein zusätzliches Laufwerk mit der Bezeichnung "MINI" angezeigt.
-2. .hex-Datei auswählen, mit der Maus auf das MINI-Laufwerkssymbol ziehen und dort loslassen. Die Übertragung auf den Calliope mini startet automatisch und ist am schnellen Blinken der gelben LED auf dem Calliope mini Board zu erkennen. Nach erfolgreicher Übertragung hört die gelbe LED auf zu blinken und leuchtet dauerhaft. Das Programm startet automatisch. HowTo-Screenshot: https://github.com/mistablinky/Calliope-Ambulance/blob/master/HowTo/transfer-to-calliope.png
+2. .hex-Datei auswählen, mit der Maus auf das MINI-Laufwerkssymbol ziehen und dort loslassen. Die Übertragung auf den Calliope mini startet automatisch und ist am schnellen Blinken der gelben LED auf dem Calliope mini Board zu erkennen. Nach erfolgreicher Übertragung hört die gelbe LED auf zu blinken und leuchtet dauerhaft. Das Programm startet automatisch. ![HowTo-Screenshot: Upload .hex-file to Calliope mini](https://github.com/mistablinky/Calliope-Ambulance/blob/master/HowTo/transfer-to-calliope.png)
 
 Die folgenden Codebeispiele sind im Repository enthalten. Die gleichnamigen .png-Grafikdateien zeigen das jeweilige Programm in der Blockansicht:
 1. mini-01_Ambulance-1.hex - Neues Projekt: blinkender Smily
