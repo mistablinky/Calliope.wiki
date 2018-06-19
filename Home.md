@@ -3,6 +3,9 @@
 Der Calliope mini ist ein Entwicklungsboard für den einfachen Einstieg in die digitale Welt und in die Programmierung. Der Einstieg ist möglich ohne weitere Vorkenntnisse. Weitere Informationen unter https://calliope.cc/.
 
 Dieses Respository enthält Codebeispiele für die Microsoft MakeCode Entwicklungsumgebung unter https://makecode.calliope.cc/. Die Beispiele führen Schritt für Schritt vom automatisch erzeugten Beispielcode beim Erstellen eines neuen Projektes bis zu einer Ambulance-Simulation mit Blaulicht und Sirene. Dabei wird der Zugriff auf Sensoren (Buttons) und Aktoren (LED-Matrix, RGB-LED, Speaker) eingeführt sowie die Verwendung von Schleifen, Logikbausteinen, Zeitgliedern und Variablen. Nach dem Öffnen der .hex-Dateien können die Beispiele sowohl in der Blockansicht, als auch in der JavaScript Ansicht editiert werden.
+* Erste Schritte mit dem Calliope Ambulace-Simulator
+* Physikalische Experimente mit dem Calliope GravityChecker
+* Mechanik, Elektronik und Programmierung vereint mit dem Calliope PaintRobot
 
 ### Codebeispiele auf Github und in MakeCode
 Um die Codebeispiele in der MakeCode Entwicklungsumgebung zu bearbeiten, sind die folgenden Schritte erforderlich:
