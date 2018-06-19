@@ -15,7 +15,3 @@ Um die Codebeispiele in der MakeCode Entwicklungsumgebung zu bearbeiten, sind di
 Um die Codebeispiele auf den Calliope mini zu übertragen und dort zu starten, sind unter Microsoft Windows die folgenden Schritte erforderlich:
 1. Calliope mini per micro-USB Kabel mit dem Comouter verbinden. Im Windows Explorer wird ein zusätzliches Laufwerk mit der Bezeichnung "MINI" angezeigt.
 2. .hex-Datei auswählen, mit der Maus auf das MINI-Laufwerkssymbol ziehen und dort loslassen. Die Übertragung auf den Calliope mini startet automatisch und ist am schnellen Blinken der gelben LED auf dem Calliope mini Board zu erkennen. Nach erfolgreicher Übertragung hört die gelbe LED auf zu blinken und leuchtet dauerhaft. Das Programm startet automatisch. ![HowTo-Screenshot: Upload .hex-file to Calliope mini](https://github.com/mistablinky/Calliope/blob/master/Documentation/transfer-to-calliope.png)
-
-
-***
-_Microsoft® und Windows® sind eingetragene Markenzeichen der Microsoft Corporation in den U.S.A. und/oder anderen Ländern. Calliope ist eine Marke der Calliope gemeinnützige GmbH Berlin (https://calliope.cc/impressum). Idee und Aufbau des Malroboters stammen von der Interactive Media Foundation gGmbH Berlin (https://tuduu.org/projekt/automatischer-malroboter)._
