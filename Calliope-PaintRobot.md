@@ -2,12 +2,12 @@ Die Codebeispiele im Ordner **Calliope PaintRobot** führen Schritt für Schritt
 
 Motivationsvideo und Schritt-für-Schritt Aufbauanleitung unter https://tuduu.org/projekt/automatischer-malroboter.
 
-### Vorschläge zur Modifikation des Aufbaus
-1. Mechanik<br>
+## Vorschläge zur Modifikation des Aufbaus
+## Mechanik
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20PaintRobot/paint-robot-mechanik-1.jpg)<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20PaintRobot/paint-robot-mechanik-2.jpg)<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20PaintRobot/paint-robot-mechanik-3.jpg)
-2. Elektrische Verbindungen<br>
+## Elektrische Verbindungen
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20PaintRobot/paint-robot-elektrik-1.jpg)
 
 ### Repository Inhalt Calliope PaintRobot
