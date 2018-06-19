@@ -10,6 +10,6 @@ Motivationsvideo und Schritt-für-Schritt Aufbauanleitung unter https://tuduu.or
 Die folgenden Codebeispiele sind im Repository enthalten:
 1. `mini-03-PaintRobot-1.hex` - Motor A dreht sich wenn Knopf A gedrückt ist<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20PaintRobot/mini-03-PaintRobot-1.png)
-2. ...
+2. (weitere Zwischenschritte)
 3. `mini-03-PaintRobot-n.hex` - Auswahl zwei verschiedener Betriebsarten über Knopf A ODER B und Abschalten über Knopf A UND B<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20PaintRobot/mini-03-PaintRobot-n.png)
