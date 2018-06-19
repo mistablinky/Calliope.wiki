@@ -2,7 +2,8 @@ Die Codebeispiele im Ordner **Calliope Ambulance** führen Schritt für Schritt 
 
 ### Repository Inhalt Calliope Ambulance
 Die folgenden Codebeispiele sind im Repository enthalten. Die gleichnamigen .png-Grafikdateien im jeweiligen Documentation Ordner zeigen das Programm in der Blockansicht:
-1. `mini-01_Ambulance-1.hex` - Neues Projekt: blinkender Smily<br>
+1. Neues Projekt: blinkender Smily<br>
+.hex-Datei: `mini-01_Ambulance-1.hex`<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20Ambulance/mini-01_Ambulance-1.png)
 2. `mini-01_Ambulance-2.hex` - Blinkende RGB-LED (Rot/Grün)<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20Ambulance/mini-01_Ambulance-2.png)
