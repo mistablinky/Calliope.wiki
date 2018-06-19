@@ -7,7 +7,9 @@ Dieses Respository enthält Codebeispiele und Dokumentation für die folgenden T
 * Physikalische Experimente mit dem [Calliope GravityChecker](https://github.com/mistablinky/Calliope/wiki/Calliope-GravityChecker)
 * Mechanik, Elektronik und Programmierung vereint mit dem [Calliope PaintRobot](https://github.com/mistablinky/Calliope/wiki/Calliope-PaintRobot)
 
-Ausgehend vom automatisch erzeugten Beispielcode beim Erstellen eines neuen Projektes führen die Beispiele Schritt für Schritt zum jeweiligen Teilziel. Arbeitsblätter helfen, den jeweils nächsten Schritt selbständig zu erarbeiten. Dabei wird u.a. der Zugriff auf Sensoren (Buttons, Beschleunigungssensor) und Aktoren (LED-Matrix, RGB-LED, Speaker, Motoren) eingeführt sowie die Verwendung von Schleifen, Logikbausteinen, Zeitgliedern und Variablen. Nach dem Öffnen der .hex-Dateien in der Microsoft MakeCode Entwicklungsumgebung unter https://makecode.calliope.cc/ können die Codebeispiele sowohl in der Blockansicht, als auch in der JavaScript Ansicht editiert werden.
+Ausgehend vom automatisch erzeugten Beispielcode beim Erstellen eines neuen Projektes führen die Beispiele Schritt für Schritt zum jeweiligen Teilziel. Arbeitsblätter helfen, den jeweils nächsten Schritt selbständig zu erarbeiten. Dabei wird u.a. der Zugriff auf Sensoren (Buttons, Beschleunigungssensor) und Aktoren (LED-Matrix, RGB-LED, Speaker, Motoren) eingeführt sowie die Verwendung von Schleifen, Logikbausteinen, Zeitgliedern und Variablen.
+
+Nach dem Öffnen der Codebeispiele (.hex-Dateien) in der Microsoft MakeCode Entwicklungsumgebung unter https://makecode.calliope.cc/ können diese sowohl in der Blockansicht, als auch in der JavaScript Ansicht editiert werden (nicht Bestandteil dieses Tutorials).
 
 ### Codebeispiele auf Github und in MakeCode
 Um die Codebeispiele in der MakeCode Entwicklungsumgebung zu bearbeiten, sind die folgenden Schritte erforderlich:
