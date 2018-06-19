@@ -1,7 +1,7 @@
 Die Codebeispiele im Ordner **Calliope Ambulance** führen Schritt für Schritt vom automatisch erzeugten Beispielcode beim Erstellen eines neuen Projektes bis zu einer Ambulance-Simulation mit Blaulicht und Sirene. Dabei wird der Zugriff auf Sensoren (Buttons) und Aktoren (LED-Matrix, RGB-LED, Speaker) eingeführt sowie die Verwendung von Schleifen, Logikbausteinen, Zeitgliedern und Variablen.
 
 ### Repository Inhalt Calliope Ambulance
-Die folgenden Codebeispiele sind im Repository enthalten. Die gleichnamigen .png-Grafikdateien im jeweiligen Documentation Ordner zeigen das Programm in der Blockansicht:
+Die folgenden Codebeispiele sind im Repository enthalten:
 1. `mini-01_Ambulance-1.hex` - Neues Projekt: blinkender Smily<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20Ambulance/mini-01_Ambulance-1.png)
 2. `mini-01_Ambulance-2.hex` - Blinkende RGB-LED (Rot/Grün)<br>
