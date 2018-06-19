@@ -1,4 +1,4 @@
-Die Codebeispiele im Ordner **Calliope Ambulance** führen Schritt für Schritt vom automatisch erzeugten Beispielcode beim Erstellen eines neuen Projektes bis zu einer Ambulance-Simulation mit Blaulicht und Sirene. Dabei wird der Zugriff auf Sensoren (Buttons) und Aktoren (LED-Matrix, RGB-LED, Speaker) eingeführt sowie die Verwendung von Schleifen, Logikbausteinen, Zeitgliedern und Variablen.
+Die Codebeispiele im Ordner **Calliope Ambulance** führen Schritt für Schritt vom automatisch erzeugten Beispielcode beim Erstellen eines neuen Projektes bis hin zu einer Ambulance-Simulation mit Blaulicht und Sirene. Dabei wird der Zugriff auf Sensoren (Buttons) und Aktoren (LED-Matrix, RGB-LED, Speaker) eingeführt sowie die Verwendung von Schleifen, Logikbausteinen, Zeitgliedern und Variablen.
 
 ### Repository Inhalt Calliope Ambulance
 Die folgenden Codebeispiele sind im Repository enthalten:
