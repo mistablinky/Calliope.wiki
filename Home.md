@@ -18,4 +18,4 @@ Um die Codebeispiele auf den Calliope mini zu übertragen und dort zu starten, s
 
 
 ***
-Microsoft, Windows und Calliope sind eingetragene Warenzeichen der jeweiligen Rechteinhaber. Idee und Aufbau des Malroboters stammen von der Interactive Media Foundation gGmbH (https://tuduu.org/projekt/automatischer-malroboter).
+_Microsoft, Windows und Calliope sind eingetragene Warenzeichen der jeweiligen Rechteinhaber. Idee und Aufbau des Malroboters stammen von der Interactive Media Foundation gGmbH (https://tuduu.org/projekt/automatischer-malroboter)._
