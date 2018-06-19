@@ -1,0 +1,1 @@
+_Microsoft® und Windows® sind eingetragene Markenzeichen der Microsoft Corporation in den U.S.A. und/oder anderen Ländern. Calliope ist eine Marke der Calliope gemeinnützige GmbH Berlin (https://calliope.cc/impressum). Idee und Aufbau des Malroboters stammen von der Interactive Media Foundation gGmbH Berlin (https://tuduu.org/projekt/automatischer-malroboter)._
