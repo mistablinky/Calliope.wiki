@@ -18,4 +18,4 @@ Um die Codebeispiele auf den Calliope mini zu übertragen und dort zu starten, s
 
 
 ***
-_Microsoft und Windows sind eingetragene Warenzeichen der jeweiligen Rechteinhaber. Calliope ist ein Projekt der Calliope gGmbH (https://calliope.cc/impressum). Idee und Aufbau des Malroboters stammen von der Interactive Media Foundation gGmbH (https://tuduu.org/projekt/automatischer-malroboter)._
+_Microsoft®, und Windows® sind eingetragene Markenzeichen der Microsoft Corporation in den Vereinigten Staaten von Amerika und/oder anderen Ländern. Calliope ist ein Projekt der Calliope gGmbH (https://calliope.cc/impressum). Idee und Aufbau des Malroboters stammen von der Interactive Media Foundation gGmbH (https://tuduu.org/projekt/automatischer-malroboter)._
