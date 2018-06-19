@@ -6,6 +6,7 @@ Dieses Respository enthält Codebeispiele und Dokumentation für die folgenden T
 * Erste Schritte mit dem [Calliope Ambulance-Simulator](https://github.com/mistablinky/Calliope/wiki/Calliope-Ambulance)
 * Physikalische Experimente mit dem [Calliope GravityChecker](https://github.com/mistablinky/Calliope/wiki/Calliope-GravityChecker)
 * Mechanik, Elektronik und Programmierung vereint mit dem [Calliope PaintRobot](https://github.com/mistablinky/Calliope/wiki/Calliope-PaintRobot)
+
 Die Beispiele führen, ausgehend vom automatisch erzeugten Beispielcode beim Erstellen eines neuen Projektes, Schritt für Schritt zum jeweiligen Teilziel. Dabei wird der Zugriff auf Sensoren (Buttons, Beschleunigungssensor) und Aktoren (LED-Matrix, RGB-LED, Speaker, Motoren) eingeführt sowie die Verwendung von Schleifen, Logikbausteinen, Zeitgliedern und Variablen. Nach dem Öffnen der .hex-Dateien in der Microsoft MakeCode Entwicklungsumgebung unter https://makecode.calliope.cc/ können die Codebeispiele sowohl in der Blockansicht, als auch in der JavaScript Ansicht editiert werden.
 
 ### Codebeispiele auf Github und in MakeCode
