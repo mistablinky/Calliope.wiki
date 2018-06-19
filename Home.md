@@ -16,3 +16,6 @@ Um die Codebeispiele auf den Calliope mini zu übertragen und dort zu starten, s
 1. Calliope mini per micro-USB Kabel mit dem Comouter verbinden. Im Windows Explorer wird ein zusätzliches Laufwerk mit der Bezeichnung "MINI" angezeigt.
 2. .hex-Datei auswählen, mit der Maus auf das MINI-Laufwerkssymbol ziehen und dort loslassen. Die Übertragung auf den Calliope mini startet automatisch und ist am schnellen Blinken der gelben LED auf dem Calliope mini Board zu erkennen. Nach erfolgreicher Übertragung hört die gelbe LED auf zu blinken und leuchtet dauerhaft. Das Programm startet automatisch. ![HowTo-Screenshot: Upload .hex-file to Calliope mini](https://github.com/mistablinky/Calliope/blob/master/Documentation/transfer-to-calliope.png)
 
+
+***
+Microsoft, Windows und Calliope sind eingetragene Warenzeichen der jeweiligen Rechteinhaber. Idee und Aufbau des Malroboters stammen von der Interactive Media Foundation gGmbH (https://tuduu.org/projekt/automatischer-malroboter).
