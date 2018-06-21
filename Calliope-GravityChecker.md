@@ -11,6 +11,6 @@ Die folgenden Codebeispiele sind im Repository enthalten:
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/mini-02_GravityChecker-1.png)
 2. `mini-02_GravityChecker-2.hex` - Änderung der Beschleunigungsmessung auf die Y-Achse (USB-Anschluss und RGB-LED liegen auf dieser Achse, entlang dieser Achse baut sich das Balkendiagramm auf)
 3. `mini-02_GravityChecker-3.hex` - Messbereich des Balkendiagramms festlegen auf 1g = vier Balken (+Pfeilspitze) -> 1024 * 1,25 = 1280<br>
-4. Anzeige stabilisieren: Schwellwert
+4. Anzeige stabilisieren: Schwellwert für Mindestbeschleunigung einführen (darunter findet keine Anzeige statt)
 5. Anzeige stabilisieren: Nur positive Beschleunigungswerte anzeigen (in Richtung USB-Anschluss)
 6. Anzeige eines Minuszeichens bei negativen Beschleunigungswerten
