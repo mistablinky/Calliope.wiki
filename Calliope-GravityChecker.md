@@ -2,6 +2,7 @@ Die Codebeispiele im Ordner **Calliope GravityChecker** demonstrieren die Abfrag
 
 ### Arbeitsblätter
 Die folgenden Arbeitsblätter sind im Repository (noch nicht) enthalten:
+
 `Calliope-GravityChecker-Programmierung.pdf`
 Die selbständige Erarbeitung der einzelnen Programmierschritte anhand von Problembeschreibungen des jeweils aktuellen Schrittes sowie durch eine mögliche textuelle Lösungsbeschreibung des jeweils nächsten Schrittes inklusive der Einführung möglicher zu verwendender (neuer) Programmelemente.
 
