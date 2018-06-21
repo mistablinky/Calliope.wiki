@@ -19,3 +19,5 @@ Die folgenden Codebeispiele sind im Repository enthalten:
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-5.png)
 6. `mini-02-GravityChecker-6.hex` - Programmperformance verbessern durch Einführung einer Variable zum Speichern des Beschleunigungsmesswertes (Mehrfachabfrage des Sensors pro Programmdurchlauf vermeiden)<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-6.png)
+7. `mini-02-GravityChecker-7.hex` - Anzeigegenauigkeit verdoppeln<br>
+![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-7.png)
