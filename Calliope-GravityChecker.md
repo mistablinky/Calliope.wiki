@@ -1,6 +1,6 @@
 Die Codebeispiele im Ordner **Calliope GravityChecker** demonstrieren die Abfrage und Anzeige von Messwerten des Calliope Beschleunigungssensors ([BMX055](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMX055-DS000-02.pdf)). Dabei wird das Programm schrittweise solange weiter entwickelt, bis ein Beschleunigungsmessgerät mit einem Messbereich von 1g und einer Auflösung von 125mg entsteht. Als Anzeige werden sowohl die 5x5 LED-Matrix in Form eines Balkendiagramms, als auch die RGB-LED zur Meßbereichsanzeige verwendet.
 
-Im experimentellen Versuch wird das so entstandene Messgerät verwendet, um die physikalischen Zusammenhänge zwischen der Drehzahl eines Gegenstandes, dem Radius zur Drehachse und der Radialbeschleunigung zu untersuchen.
+Im experimentellen Versuch wird das so entstandene Messgerät verwendet, um die physikalischen Zusammenhänge zwischen der Drehzahl eines Gegenstandes, dem Radius zur Drehachse und der Radialbeschleunigung zu untersuchen. Weitere Experimente widmen sich der Richtung der Erdbeschleunigung und der Untersuchung von Beschleunigungswerten im freien Fall.
 
 ### Vorüberlegungen zur Verwendung des Beschleunigungssensors
 > Welche Daten liefert der Sensor?
