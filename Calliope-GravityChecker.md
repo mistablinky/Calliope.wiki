@@ -2,6 +2,7 @@ Die Codebeispiele im Ordner **Calliope GravityChecker** demonstrieren die Abfrag
 
 ### Vorüberlegungen zur Verwendung des Beschleunigungssensors
 > Welche Daten liefert der Sensor?
+
 Der Meßbereich des Sensors ist standardmäßig auf +/-2g voreingestellt
 
 ### Repository Inhalt Calliope GravityChecker
