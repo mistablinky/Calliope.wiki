@@ -22,7 +22,7 @@ Die folgenden Codebeispiele sind im Repository enthalten:
 
 2. `mini-02-GravityChecker-2.hex` - Änderung der Beschleunigungsmessung in Richtung der Y-Achse (USB-Anschluss und RGB-LED liegen auf dieser Achse, entlang dieser Achse baut sich das Balkendiagramm auf)<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-2.png)<br>
-**Problem:** Es ist unklar, welche Werte angezeigt werden, da sich der Messbereich je nach Maximalwert dynamisch verändert.
+**Problem:** Es ist unklar, welche Werte angezeigt werden, da sich der Messbereich je nach maximalem Messwert dynamisch verändert.
 
 3. `mini-02-GravityChecker-3.hex` - Messbereich des Balkendiagramms festlegen auf 1g = vier Balken (+Pfeilspitze) -> 1024mg * 1,25 = 1280mg<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-3.png)<br>
