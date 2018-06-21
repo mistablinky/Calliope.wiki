@@ -12,7 +12,7 @@ Im experimentellen Versuch wird das entstandene Messgerät verwendet, um die phy
 ### Vorüberlegungen zur Verwendung des Beschleunigungssensors
 > Welche Daten liefert der Sensor?
 
-Der Sensor ist standardmäßig auf einen Messbereich von +/-2g eingestellt und liefert Beschleunigungswerte in _mg_. 1g (Erdbeschleunigung) entspricht einem Wert von 1024.
+Der Sensor ist standardmäßig auf einen Messbereich von +/-2g eingestellt und liefert Beschleunigungswerte in _mg_. 1g (Erdbeschleunigung) entspricht einem Messwert von 1024, 500mg entsprechen einem Messwert von 512.
 
 ### Programmierschritte für den Calliope GravityChecker
 Die folgenden Codebeispiele sind im Repository enthalten:
