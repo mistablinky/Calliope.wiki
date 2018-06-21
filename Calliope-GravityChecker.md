@@ -19,5 +19,5 @@ Die folgenden Codebeispiele sind im Repository enthalten:
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-5.png)
 6. `mini-02-GravityChecker-6.hex` - Programmperformance verbessern durch Einführung einer Variable zum Speichern des Beschleunigungsmesswertes (Mehrfachabfrage des Sensors pro Programmdurchlauf vermeiden)<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-6.png)
-7. `mini-02-GravityChecker-7.hex` - Anzeigegenauigkeit verdoppeln<br>
+7. `mini-02-GravityChecker-7.hex` - Anzeigegenauigkeit verdoppeln: Messbereich des Balkendiagramms festlegen auf 500mg = vier Balken (+Pfeilspitze) -> 512mg * 1,25 = 640mg. Bei Messwerten größer 500mg leuchtet die RGB-LED rot auf um anzuzeigen, dass dem angezeigten Messwert 500mg hinzuzufügen sind.<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-7.png)
