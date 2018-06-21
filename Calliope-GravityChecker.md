@@ -26,7 +26,7 @@ Die folgenden Codebeispiele sind im Repository enthalten:
 
 3. `mini-02-GravityChecker-3.hex` - Messbereich des Balkendiagramms festlegen auf 1g = vier Balken (+Pfeilspitze) -> 1024mg * 1,25 = 1280mg<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-3.png)<br>
-**Problem:** Es gelingt keine Null-Anzeige und zu unruhiges Anzeigeverhalten im Freihandversuch.
+**Problem:** Es gelingt keine Null-Anzeige sowie zu unruhiges Anzeigeverhalten im Freihandversuch.
 
 4. `mini-02-GravityChecker-4.hex` - Anzeige stabilisieren: Nur positive Beschleunigungswerte anzeigen (in Richtung USB-Anschluss) und Schwellwert für Mindestbeschleunigung einführen (darunter findet keine Anzeige statt) -> z.B. Schwellwert = 175mg<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-4.png)
