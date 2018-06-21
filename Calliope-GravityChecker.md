@@ -15,7 +15,8 @@ Der Sensor ist standardmäßig auf einen Messbereich von +/-2g eingestellt und l
 ### Programmierschritte für den Calliope GravityChecker
 Die folgenden Codebeispiele sind im Repository enthalten:
 1. `mini-02-GravityChecker-1.hex` - Beschleunigung in X-Achse auf Balkendiagramm darstellen, Skalierung automatisch<br>
-![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-1.png)
+![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-1.png)<br>
+**Problem:** Das Balkendiagramm baut sich um 90 Grad verdreht zur Beschleunigungsachse auf.
 2. `mini-02-GravityChecker-2.hex` - Änderung der Beschleunigungsmessung auf die Y-Achse (USB-Anschluss und RGB-LED liegen auf dieser Achse, entlang dieser Achse baut sich das Balkendiagramm auf)<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-2.png)
 3. `mini-02-GravityChecker-3.hex` - Messbereich des Balkendiagramms festlegen auf 1g = vier Balken (+Pfeilspitze) -> 1024mg * 1,25 = 1280mg<br>
