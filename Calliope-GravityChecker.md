@@ -3,7 +3,8 @@ Die Codebeispiele im Ordner **Calliope GravityChecker** demonstrieren die Abfrag
 ### Vorüberlegungen zur Verwendung des Beschleunigungssensors
 > Welche Daten liefert der Sensor?
 
-Der Meßbereich des Sensors ist standardmäßig auf +/-2g voreingestellt
+Der Messbereich des Sensors ist standardmäßig auf +/-2g voreingestellt und kann bis auf einen Messbereich von +/-8g erhöht werden.<br>
+![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/acc-messbereich.png)
 
 ### Repository Inhalt Calliope GravityChecker
 Die folgenden Codebeispiele sind im Repository enthalten:
