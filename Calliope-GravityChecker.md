@@ -2,7 +2,7 @@ Die Codebeispiele im Ordner **Calliope GravityChecker** demonstrieren die Abfrag
 
 ### Arbeitsblätter
 `Calliope-GravityChecker-Programmierung.pdf`
-Die selbständige Erarbeitung der einzelnen Programmschritte anhand von Problembeschreibungen des jeweils aktuellen Schrittes sowie durch eine mögliche textuelle Lösungsbeschreibung inklusive der Einführung möglicher zu verwendender Programmelemente.
+Die selbständige Erarbeitung der einzelnen Programmierschritte anhand von Problembeschreibungen des jeweils aktuellen Schrittes sowie durch eine mögliche textuelle Lösungsbeschreibung inklusive der Einführung möglicher zu verwendender Programmelemente.
 
 `Calliope-GravityChecker-Experiment.pdf`
 Im experimentellen Versuch wird das so entstandene Messgerät verwendet, um die physikalischen Zusammenhänge zwischen der Drehzahl eines Gegenstandes, dem Radius zur Drehachse und der Radialbeschleunigung zu untersuchen. Weitere Experimente widmen sich der Richtung der Erdbeschleunigung und der Untersuchung von Beschleunigungswerten im freien Fall.
@@ -12,7 +12,7 @@ Im experimentellen Versuch wird das so entstandene Messgerät verwendet, um die 
 
 Der Sensor ist standardmäßig auf einen Messbereich von +/-2g eingestellt und liefert Beschleunigungswerte in _mg_. 1g (Erdbeschleunigung) entspricht einem Wert von 1024.
 
-### Repository Inhalt Calliope GravityChecker
+### Programmierschritte für den Calliope GravityChecker
 Die folgenden Codebeispiele sind im Repository enthalten:
 1. `mini-02-GravityChecker-1.hex` - Beschleunigung in X-Achse auf Balkendiagramm darstellen, Skalierung automatisch<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-1.png)
