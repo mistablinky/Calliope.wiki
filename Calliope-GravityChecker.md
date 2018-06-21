@@ -7,15 +7,15 @@ Der Sensor ist standardmäßig auf einen Messbereich von +/-2g eingestellt und l
 
 ### Repository Inhalt Calliope GravityChecker
 Die folgenden Codebeispiele sind im Repository enthalten:
-1. `mini-02_GravityChecker-1.hex` - Beschleunigung in X-Achse auf Balkendiagramm darstellen, Skalierung automatisch<br>
+1. `mini-02-GravityChecker-1.hex` - Beschleunigung in X-Achse auf Balkendiagramm darstellen, Skalierung automatisch<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-1.png)
-2. `mini-02_GravityChecker-2.hex` - Änderung der Beschleunigungsmessung auf die Y-Achse (USB-Anschluss und RGB-LED liegen auf dieser Achse, entlang dieser Achse baut sich das Balkendiagramm auf)<br>
+2. `mini-02-GravityChecker-2.hex` - Änderung der Beschleunigungsmessung auf die Y-Achse (USB-Anschluss und RGB-LED liegen auf dieser Achse, entlang dieser Achse baut sich das Balkendiagramm auf)<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-2.png)
-3. `mini-02_GravityChecker-3.hex` - Messbereich des Balkendiagramms festlegen auf 1g = vier Balken (+Pfeilspitze) -> 1024mg * 1,25 = 1280mg<br>
+3. `mini-02-GravityChecker-3.hex` - Messbereich des Balkendiagramms festlegen auf 1g = vier Balken (+Pfeilspitze) -> 1024mg * 1,25 = 1280mg<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-3.png)
-4. Anzeige stabilisieren: Nur positive Beschleunigungswerte anzeigen (in Richtung USB-Anschluss) und Schwellwert für Mindestbeschleunigung einführen (darunter findet keine Anzeige statt) -> z.B. 175mg<br>
+4. `mini-02-GravityChecker-4.hex` - Anzeige stabilisieren: Nur positive Beschleunigungswerte anzeigen (in Richtung USB-Anschluss) und Schwellwert für Mindestbeschleunigung einführen (darunter findet keine Anzeige statt) -> z.B. 175mg<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-4.png)
-5. Anzeige eines Minuszeichens bei negativen Beschleunigungswerten<br>
+5. `mini-02-GravityChecker-5.hex` - Anzeige eines Minuszeichens bei negativen Beschleunigungswerten<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-5.png)
-6. ...<br>
+6. `mini-02-GravityChecker-6.hex` - ...<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-6.png)
