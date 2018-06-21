@@ -1,6 +1,7 @@
 Die Codebeispiele im Ordner **Calliope GravityChecker** demonstrieren die Abfrage und Anzeige von Messwerten des Calliope Beschleunigungssensors ([BMX055](https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMX055-DS000-02.pdf)). Dabei wird das Programm schrittweise solange weiter entwickelt, bis ein Beschleunigungsmessgerät mit einem Messbereich von 1g und einer Auflösung von 125mg entsteht. Als Anzeige werden sowohl die 5x5 LED-Matrix in Form eines Balkendiagramms, als auch die RGB-LED zur Meßbereichsanzeige verwendet.
 
 ### Arbeitsblätter
+Die folgenden Arbeitsblätter sind im Repository (noch nicht) enthalten:
 `Calliope-GravityChecker-Programmierung.pdf`
 Die selbständige Erarbeitung der einzelnen Programmierschritte anhand von Problembeschreibungen des jeweils aktuellen Schrittes sowie durch eine mögliche textuelle Lösungsbeschreibung des jeweils nächsten Schrittes inklusive der Einführung möglicher zu verwendender (neuer) Programmelemente.
 
