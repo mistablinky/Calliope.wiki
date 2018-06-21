@@ -17,5 +17,5 @@ Die folgenden Codebeispiele sind im Repository enthalten:
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-4.png)
 5. `mini-02-GravityChecker-5.hex` - Anzeige eines Minuszeichens bei negativen Beschleunigungswerten<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-5.png)
-6. `mini-02-GravityChecker-6.hex` - ...<br>
+6. `mini-02-GravityChecker-6.hex` - Programmperformance verbessern durch Einführung einer Variable zum Speichern des Beschleunigungsmesswertes (Mehrfachabfrage des Sensors pro Programmdurchlauf vermeiden)<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-6.png)
