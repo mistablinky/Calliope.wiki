@@ -4,7 +4,7 @@ Die Codebeispiele im Ordner **Calliope GravityChecker** demonstrieren die Abfrag
 Die folgenden Arbeitsblätter sind im Repository (noch nicht) enthalten:
 
 `Calliope-GravityChecker-Programmierung.pdf`
-Die selbständige Erarbeitung der einzelnen Programmierschritte anhand von Problembeschreibungen des jeweils aktuellen Schrittes sowie durch eine mögliche textuelle Lösungsbeschreibung des jeweils nächsten Schrittes inklusive der Einführung möglicher zu verwendender (neuer) Programmelemente.
+Die selbständige Erarbeitung der einzelnen Programmierschritte anhand von Problembeschreibungen des jeweils aktuellen Schrittes sowie durch eine textuelle Lösungsbeschreibung des jeweils nächsten Schrittes inklusive der Einführung möglicher zu verwendender (neuer) Programmelemente.
 
 `Calliope-GravityChecker-Experiment.pdf`
 Im experimentellen Versuch wird das entstandene Messgerät verwendet, um die physikalischen Zusammenhänge zwischen der Drehzahl eines Gegenstandes, dem Radius zur Drehachse und der Radialbeschleunigung zu untersuchen. Weitere Experimente widmen sich der Richtung der Erdbeschleunigung und der Untersuchung von Beschleunigungswerten im freien Fall.
