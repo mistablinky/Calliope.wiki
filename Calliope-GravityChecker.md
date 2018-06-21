@@ -7,12 +7,10 @@ Der Sensor ist standardmäßig auf einen Messbereich von +/-2g eingestellt und l
 
 ### Repository Inhalt Calliope GravityChecker
 Die folgenden Codebeispiele sind im Repository enthalten:
-1. `mini-02_GravityChecker-1.hex` - Beschleunigung in X-Achse auf Balkendiagramm darstellen, Skalierung und Sensorempfindlichkeit automatisch<br>
+1. `mini-02_GravityChecker-1.hex` - Beschleunigung in X-Achse auf Balkendiagramm darstellen, Skalierung automatisch<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/mini-02_GravityChecker-1.png)
 2. `mini-02_GravityChecker-2.hex` - Änderung der Beschleunigungsmessung auf die Y-Achse (USB-Anschluss und RGB-LED liegen auf dieser Achse, entlang dieser Achse baut sich das Balkendiagramm auf)
-3. `mini-02_GravityChecker-3.hex` - Skalierung des Balkendiagramms folgendermaßen festlegen:<br>
-0g ohne Anzeige<br>
-ab 0,25g ein Balken<br>
-ab 0,5g zwei Balken<br>
-ab 0,75g drei Balken<br>
-ab 1g vier Balken (+Pfeilspitze)
+3. `mini-02_GravityChecker-3.hex` - Messbereich des Balkendiagramms festlegen auf 1g = vier Balken (+Pfeilspitze) -> 1024 * 1,25 = 1280<br>
+4. Anzeige stabilisieren: Schwellwert
+5. Anzeige stabilisieren: Nur positive Beschleunigungswerte anzeigen (in Richtung USB-Anschluss)
+6. Anzeige eines Minuszeichens bei negativen Beschleunigungswerten
