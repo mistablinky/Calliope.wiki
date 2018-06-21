@@ -26,7 +26,7 @@ Die folgenden Codebeispiele sind im Repository enthalten:
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-3.png)<br>
 **Problem:** Es gelingt keine Null-Anzeige und zu unruhiges Anzeigeverhalten im Freihandversuch.
 
-4. `mini-02-GravityChecker-4.hex` - Anzeige stabilisieren: Nur positive Beschleunigungswerte anzeigen (in Richtung USB-Anschluss) und Schwellwert für Mindestbeschleunigung einführen (darunter findet keine Anzeige statt) -> z.B. 175mg<br>
+4. `mini-02-GravityChecker-4.hex` - Anzeige stabilisieren: Nur positive Beschleunigungswerte anzeigen (in Richtung USB-Anschluss) und Schwellwert für Mindestbeschleunigung einführen (darunter findet keine Anzeige statt) -> z.B. Schwellwert = 175mg<br>
 ![](https://github.com/mistablinky/Calliope/blob/master/Documentation/Calliope%20GravityChecker/02-GravityChecker-4.png)
 
 5. `mini-02-GravityChecker-5.hex` - Anzeige eines Minuszeichens bei negativen Beschleunigungswerten<br>
